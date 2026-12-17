@@ -23,3 +23,15 @@ Status: shared-save managed tests passed on Android; Unity acceptance pending.
 - Original artwork, visual acceptance, exact unlock timing and satellite combat integration remain pending.
 
 No APK release or original game assets were uploaded.
+
+## 2026-12-18 — Satellite combat and orbit
+
+Status: scoped Android combat tests and native scalar comparison passed; Unity acceptance pending.
+
+- Implemented orbital movement, radial targeting, Drill and Nova strike planning, and Bomber shell timing and crater planning.
+- Passed 20,124 managed checks, including 1,024 bit-identical comparisons against the original ARM64 damage-budget method and 1,080 strike plans.
+- Ran 2,400 detached combat frames and 1,200 additional frames through the ordinary campaign simulation. All three weapon kinds fired; 89 campaign destruction events matched 89 reward events.
+- Prepared an opt-in Unity combat adapter. It remains disabled by default until original art, native timing and Unity rendering are accepted.
+- Four changed C# files passed syntax parsing. Full native trajectory and visual parity remain pending.
+
+No APK release, original binaries, assets or saves were uploaded.
