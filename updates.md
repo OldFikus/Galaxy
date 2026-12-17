@@ -69,3 +69,12 @@ No APK, original assets, binaries or saves were uploaded.
 - Remaining: purchases, skill and progression event producers, full login-day lifecycle, UI and Unity acceptance. Native review was static; no full native parity claim.
 
 No APK, original assets, binaries or saves were uploaded.
+
+## 2026-12-18 — Quest action receipts and login lifecycle
+
+- Connected successful ordinary weapon purchases, skill purchases/activation, chest opening, item salvage and planet completion to the existing metrics owner in source. Added login-day staging and separate accounting of delayed planet rewards.
+- Passed 84 managed action checks: 20 upgrades, one weapon unlock, three paid skill summons, successful skill activation and repeat rejection, three chest opens, salvage, and planet completion with delayed claim.
+- Revalidated 7,214 ordinary combat tracker checks and syntax parsing for ten changed C# files. Twelve native method hashes were verified; complete native execution parity is not established.
+- Prestige counters, additional achievement projections, UI and Unity acceptance remain pending.
+
+No APK, original assets, binaries or saves were uploaded.
