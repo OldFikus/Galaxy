@@ -59,3 +59,13 @@ No APK, original assets, binaries or saves were uploaded.
 - Live metric tracking, native shuffle parity, battle pass reward delivery and Unity presentation remain pending. No premium entitlement or ad-service simulation.
 
 No APK, original assets, binaries or saves were uploaded.
+
+## 2026-12-18 — Free pass rewards and ordinary quest metrics
+
+- Implemented atomic free battle pass reward staging, including gems, chest queue and durable mine-tool delivery. Premium remains locked.
+- Passed 228 reward transaction checks, including 51 initial free-tier claims and an additional existing-mine delivery with failure recovery and exactly-once retry.
+- Connected ordinary combat frame metrics in source. Passed 7,214 managed checks over 1,200 real campaign simulation frames with a test fleet: 102 destroyed blocks and 102 credit events. Daily rollover, wallet earnings, save reload and event exclusion were verified.
+- Passed all 7,312 existing drone regression checks and syntax parsing for eight changed C# files.
+- Remaining: purchases, skill and progression event producers, full login-day lifecycle, UI and Unity acceptance. Native review was static; no full native parity claim.
+
+No APK, original assets, binaries or saves were uploaded.
