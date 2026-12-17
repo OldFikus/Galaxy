@@ -78,3 +78,12 @@ No APK, original assets, binaries or saves were uploaded.
 - Prestige counters, additional achievement projections, UI and Unity acceptance remain pending.
 
 No APK, original assets, binaries or saves were uploaded.
+
+## 2026-12-18 — Achievement profile providers and prestige receipts
+
+- Implemented 12 current-profile achievement providers and four high-water metric observations for ordinary gameplay. Added prestige count/peak staging without duplicating existing lifetime prestige points.
+- Passed 54 managed checks in 24 profile variations on Android, including equipment masks, achievement eligibility, ten real weapon upgrades, peak retention, rollback and reload. Managed build reported zero warnings/errors.
+- Unity source integration is prepared; full prestige transition execution, native semantic parity and Unity acceptance remain pending.
+- Remote command timeouts interrupted follow-up regressions and local journal verification.
+
+No APK, original assets, binaries or saves were uploaded.
