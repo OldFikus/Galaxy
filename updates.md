@@ -35,3 +35,18 @@ Status: scoped Android combat tests and native scalar comparison passed; Unity a
 - Four changed C# files passed syntax parsing. Full native trajectory and visual parity remain pending.
 
 No APK release, original binaries, assets or saves were uploaded.
+
+## 2026-12-18 — Satellite art and Observatory lifecycle
+
+- Recovered and verified four original texture payloads locally; connected supported texture loading in Unity source.
+- Staged Observatory initialization with galaxy unlock rather than first menu entry. Passed 334 managed checks in 24 lifecycle scenarios, including reward claiming and rollback.
+- Unity compilation and rendered acceptance remain pending.
+
+## 2026-12-18 — Orbital presentation and Bomber arc
+
+- Executed the original ARM64 arc calculation on the smartphone in an isolated test harness. All 2,048 vectors (6,144 components) matched bit-for-bit.
+- Passed 937,396 managed geometry checks covering arc comparisons and 100 orbit radii. Full native mesh parity is not established.
+- Connected dashed orbit geometry and timed shell/ring effects to the opt-in Unity preview; particle art, sound and rendered acceptance remain pending.
+- Revalidated 11,951 progression checks, four texture hashes and ten source files with no syntax errors.
+
+No APK, original assets, binaries or saves were uploaded.
