@@ -50,3 +50,12 @@ No APK release, original binaries, assets or saves were uploaded.
 - Revalidated 11,951 progression checks, four texture hashes and ten source files with no syntax errors.
 
 No APK, original assets, binaries or saves were uploaded.
+
+## 2026-12-18 — Daily quests, achievements and battle pass core
+
+- Recovered the authored configuration locally: 17 daily tasks, 50 achievement groups with 115 tiers, and 41 initial battle pass tiers with an endless repeating block.
+- Implemented detached daily selection, UTC rollover, streaks, sequential achievement claims and atomic gem reward staging. Prepared the battle pass ladder and completion-based claimability model.
+- Passed 60,569 managed checks on Android, including 730 date selections, all 115 achievement tiers, 250 ladder horizons and 1,024 exact ARM64 pass-key comparisons.
+- Live metric tracking, native shuffle parity, battle pass reward delivery and Unity presentation remain pending. No premium entitlement or ad-service simulation.
+
+No APK, original assets, binaries or saves were uploaded.
