@@ -1,0 +1,17 @@
+name: Предложение
+description: Предложите улучшение для игрового процесса или интерфейса.
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Что вы хотите улучшить?
+      description: В какой игровой ситуации вам пригодится изменение?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Как это должно работать?
+      description: Опишите действия игрока и ожидаемый результат. Можно приложить эскиз без личных данных.
+    validations:
+      required: true

@@ -1,0 +1,36 @@
+name: Отчёт об ошибке
+description: Сообщите, где произошёл сбой и как его повторить.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Проверьте [открытые обращения](https://github.com/OldFikus/Galaxy/issues). Укажите в заголовке, что именно не работает. Уберите со снимков экрана личные данные.
+  - type: input
+    id: version
+    attributes:
+      label: Версия Galaxy
+      placeholder: «0.1.150.11» или «не знаю»
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Модель устройства и версия Android
+      placeholder: Pixel 7, Android 14
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как повторить ошибку?
+      description: Укажите режим или экран и перечислите действия по порядку.
+      placeholder: |
+        1. Открыть мастерскую дронов.
+        2. Выбрать…
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Что произошло и чего вы ожидали?
+      description: Если это поможет, добавьте снимок экрана или запись.
+    validations:
+      required: true
