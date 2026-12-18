@@ -150,3 +150,13 @@ No APK, original assets, binaries, signing material or saves were uploaded.
 - This is Windows-managed and Unity Editor acceptance only. A kill during the filesystem's atomic operation, power loss, Android player behavior and APK update remain unverified.
 
 No APK, original assets, binaries, signing material or saves were uploaded.
+
+
+## 2026-12-19 — ARM64 mobile persistence and storage policy
+
+- Transferred four standalone project/test files to an isolated mobile workspace, verifying SHA-256 against the PC. Built with .NET 8 on Ubuntu 24.04 ARM64 running on the Android phone; zero compiler errors or warnings.
+- Initial private-environment tests passed 11/11. Shared emulated storage passed only 8/11, with concurrent-write and lock-waiter failures. This established that shared storage is not suitable for canonical transactional saves.
+- Added a guard against known shared Android storage paths and specified app-private storage as the required integration contract. The new policy test failed before implementation, then the Windows managed suite passed 12/12. Final ARM64 private environment passed 12/12 and eight further repetitions (96/96). The Unity 2022.3.62f2 editor smoke test also passed again, with zero C# errors/warnings.
+- The path guard is not a security sandbox. Android player integration must use a trusted app-internal directory. Actual Unity Android player behavior, power-loss durability and APK updating remain pending.
+
+No APK, original assets, binaries, signing material or saves were uploaded.
