@@ -87,3 +87,12 @@ No APK, original assets, binaries or saves were uploaded.
 - Remote command timeouts interrupted follow-up regressions and local journal verification.
 
 No APK, original assets, binaries or saves were uploaded.
+
+## 2026-12-18 — Quest and Galactic Pass reference panels
+
+- Restored the Android connection and verified the previous profile checkpoint and local journals.
+- Added a read-only screen projection and source-level modal panels for daily tasks, achievements and the Galactic Pass, using recovered sidebar buttons and existing claim transactions. Preserved scroll position after claims and added stale-day/generation guards. Premium remains disabled.
+- Passed 2,500 new managed checks (366 daily selections and 250 ladder horizons), plus 84 action, 228 reward and 7,214 frame regression checks: 10,026 total. Managed builds reported zero warnings/errors.
+- Original reward icons, achievement layout parity, Unity compilation, rendering and input acceptance remain pending. Only the screen model and C# syntax have been checked.
+
+No APK, original assets, binaries or saves were uploaded.
