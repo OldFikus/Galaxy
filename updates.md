@@ -140,3 +140,13 @@ No original assets, binaries or saves were uploaded.
 - Galaxy remains the public development journal; implementation sources and detailed local evidence are maintained separately. Future entries will report verified results and limitations.
 
 No APK, original assets, binaries, signing material or saves were uploaded.
+
+
+## 2026-12-19 — Cross-process persistence and Unity editor acceptance
+
+- Extended the standalone persistence suite to 11 scenarios, including eight competing child-process writers, blocked file replacement and retry, termination while waiting for the writer lock, orphan staged file isolation and truncation detection.
+- Completed 16 clean repetitions (176/176 scenarios), including 128 child-process write attempts and 16 forced waiter terminations. Each process race accepted exactly one writer; the previous record remained intact after blocked replacement and terminated waiters.
+- Imported the unchanged persistence logic into a fresh Unity 2022.3.62f2 editor smoke project. Added explicit nullable context after the first compile warning, then repeated the managed suite (11/11) and Unity batch-mode test: exit 0, zero C# errors/warnings, successful initial write, replacement, stale-write rejection and round-trip read.
+- This is Windows-managed and Unity Editor acceptance only. A kill during the filesystem's atomic operation, power loss, Android player behavior and APK update remain unverified.
+
+No APK, original assets, binaries, signing material or saves were uploaded.
