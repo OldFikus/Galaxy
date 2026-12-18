@@ -114,3 +114,12 @@ No APK, original assets, binaries or saves were uploaded.
 - Added source-level integration with the existing progression owner; two changed C# files passed syntax parsing. Original upgrade UI and Unity acceptance remain pending.
 
 No APK, original assets, binaries or saves were uploaded.
+
+## 2026-12-18 — Prestige and Supernova logical world transitions
+
+- Compiled and exercised the existing progression owner and transition sources on Android ARM64, using a test-only field serialization shim instead of Unity's serializer.
+- Fixed post-reset energy capacity resolution from the staged profile rather than carrying forward the previous capacity.
+- Passed 47 managed checks across three successful logical transitions: prestige, galaxy travel and Supernova. Verified preservation of six unrelated profile rows, populated mine and equipped drone, equipped skill, Observatory state, claimed daily/pass rewards and permanent weapon upgrades, plus rollback and stale-generation rejection.
+- Full Unity runtime, rendering and native reset parity remain pending. No APK was built or installed, and no new signing key was created.
+
+No original assets, binaries or saves were uploaded.
