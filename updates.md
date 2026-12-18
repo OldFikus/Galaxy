@@ -96,3 +96,12 @@ No APK, original assets, binaries or saves were uploaded.
 - Original reward icons, achievement layout parity, Unity compilation, rendering and input acceptance remain pending. Only the screen model and C# syntax have been checked.
 
 No APK, original assets, binaries or saves were uploaded.
+
+## 2026-12-18 — Quest and Galactic Pass reward art
+
+- Recovered nine original texture payloads locally, including all seven authored reward icon mappings plus check-mark and lock graphics. Verified hashes and atlas bounds; added a validated texture loader and fallback labels for unsupported hardware.
+- Added typed reward icon/amount rows and pinned the complete-all daily bonus above the scrolling task list. No reward economics or paid entitlement behavior changed.
+- Passed 394,625 managed art/projection checks covering 65,710 tiers and 262,840 reward mappings. Revalidated 2,500 screen checks, for 397,125 combined checks; four C# files passed syntax parsing.
+- Unity rendering, exact status-icon binding, localization, notifications and on-device interaction remain pending. Next major phase: prestige and Supernova.
+
+No APK, original assets, binaries or saves were uploaded.
