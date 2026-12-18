@@ -105,3 +105,12 @@ No APK, original assets, binaries or saves were uploaded.
 - Unity rendering, exact status-icon binding, localization, notifications and on-device interaction remain pending. Next major phase: prestige and Supernova.
 
 No APK, original assets, binaries or saves were uploaded.
+
+## 2026-12-18 — Prestige and Supernova meta shop transactions
+
+- Reused the existing recovered pricing engine in a guarded profile transaction adapter for seven purchase modes, including the prestige tutorial and separate currency balances.
+- Passed 2,472 managed checks on Android, including 402 staged purchases, all 180 ordinary weapon modification slots, all 30 Supernova slots, denied purchases, rollback and stale-write rejection.
+- Verified detached Supernova profile reset preserves permanent weapon upgrades and unrelated save rows. Full active-world reset acceptance remains pending.
+- Added source-level integration with the existing progression owner; two changed C# files passed syntax parsing. Original upgrade UI and Unity acceptance remain pending.
+
+No APK, original assets, binaries or saves were uploaded.
