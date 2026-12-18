@@ -181,3 +181,13 @@ No APK, original assets, binaries, signing material or saves were uploaded.
 - The economics remain provisional original test values. Timed extraction, a multi-item inventory, visual gameplay, native Unity Android player acceptance and APK updating remain pending.
 
 No APK, original assets, binaries, signing material or saves were uploaded.
+
+
+## 2026-12-19 — Lumen Relay: first standalone Windows prototype
+
+- Built an independent Unity 2022.3.62f2 project with a procedural extraction station, original prototype interface, animated extractor and cargo indicators. Timed extraction stops at full capacity; delivery and upgrades are available through keyboard and on-screen controls. The verified persistence/progression modules run in a separate application data location.
+- First build exposed a compilation issue; first standalone run exposed missing shader references. Fixed both, added the image conversion module for an off-screen GPU test, and refined scene framing and lighting based on the actual rendered image.
+- Final Windows x64 build succeeded (70,152,350 bytes Unity report, zero build errors, one build warning; zero C# errors/warnings). Editor session test and standalone Player smoke both passed, including extraction timing, full-hold stop, delivery, upgrade and reload. GPU render passed and produced a manually inspected 1280x720 scene capture.
+- This is an early original visual prototype, not final artwork or comprehensive interactive UI acceptance. Native Android player, touch interaction acceptance, expanded gameplay and production economy remain pending. The historical project and installed Android application remain unchanged.
+
+No APK, original assets, binaries, signing material or saves were uploaded.
