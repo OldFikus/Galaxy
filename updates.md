@@ -160,3 +160,13 @@ No APK, original assets, binaries, signing material or saves were uploaded.
 - The path guard is not a security sandbox. Android player integration must use a trusted app-internal directory. Actual Unity Android player behavior, power-loss durability and APK updating remain pending.
 
 No APK, original assets, binaries, signing material or saves were uploaded.
+
+
+## 2026-12-19 — Original transactional progression core
+
+- Implemented an independent .NET Standard 2.1 progression module on top of the verified persistence layer. It supports a resource balance, upgrade level, versioned state and operation receipts committed atomically with state. Duplicate operations do not re-award or re-charge; conflicting receipts, insufficient funds, invalid amounts and arithmetic overflow are rejected.
+- Completed 15 managed scenarios, including concurrent unique grants, duplicate receipts, limited-funds purchases, restart recovery and incompatible-save rejection. Repeated the suite 16 times on Windows (240/240), exercising 640 concurrent attempts. Persistence regression passed 12/12.
+- Compiled on Ubuntu ARM64 running on the Android phone with zero warnings/errors; initial 15/15 and eight further repetitions (120/120). Unity 2022.3.62f2 editor batch smoke passed with zero compiler warnings/errors, including persisted purchase receipt replay protection.
+- Upgrade costs are provisional original test values. Receipt lifecycle/compaction, trusted earning sources, gameplay balancing, server authorization, actual Unity Android player acceptance and APK updating remain pending.
+
+No APK, original assets, binaries, signing material or saves were uploaded.
