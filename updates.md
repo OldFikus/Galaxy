@@ -123,3 +123,20 @@ No APK, original assets, binaries or saves were uploaded.
 - Full Unity runtime, rendering and native reset parity remain pending. No APK was built or installed, and no new signing key was created.
 
 No original assets, binaries or saves were uploaded.
+
+
+## 2026-12-19 — Original game roadmap and workspace inventory
+
+- Established a separate development workspace for an original space-mining game, targeting Unity/Android first and Roblox later. Historical project files and installed builds remain untouched.
+- Compared 599 C# paths across the Android and PC workspaces by SHA-256: 560 byte-identical, 18 mobile-only, 18 different, and three PC-only generated build files. Archived the mobile development journals with verified hashes. No legacy source or game assets were imported into the new project.
+- Adopted a staged roadmap: inventory and provenance review; independent core integration; Unity compilation and tests; original gameplay, balance and presentation; Android packaging and acceptance; then Luau, networking and Roblox acceptance.
+- The previous 90/151 checkpoint is historical; the original game's completion is assessed separately by verified milestones.
+
+## 2026-12-19 — Independent progress persistence
+
+- Implemented a standalone, versioned C# persistence module targeting .NET Standard 2.1, with revision checks, SHA-256 integrity verification, writer exclusion and same-directory staged updates. Uses original synthetic test data and no legacy save schema.
+- Passed six Windows managed test scenarios, repeated 32 times (192/192 test cases). The repeated concurrency scenarios exercised 512 competing write attempts and produced exactly one accepted writer per scenario.
+- Unity runtime, Android filesystem behavior, cross-process access and interruption/power-loss acceptance remain pending. No APK was built, installed or re-signed.
+- Galaxy remains the public development journal; implementation sources and detailed local evidence are maintained separately. Future entries will report verified results and limitations.
+
+No APK, original assets, binaries, signing material or saves were uploaded.
