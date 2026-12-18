@@ -170,3 +170,14 @@ No APK, original assets, binaries, signing material or saves were uploaded.
 - Upgrade costs are provisional original test values. Receipt lifecycle/compaction, trusted earning sources, gameplay balancing, server authorization, actual Unity Android player acceptance and APK updating remain pending.
 
 No APK, original assets, binaries, signing material or saves were uploaded.
+
+
+## 2026-12-19 — Original mining, cargo and upgrade loop
+
+- Extended the standalone progression core with a limited cargo hold, mining, partial unloading, conversion to spendable resources and capacity upgrades. Cargo, balance and accepted receipts are committed together; duplicate unloads, insufficient cargo, over-capacity mining and arithmetic overflow are rejected.
+- Added version 2 of the original project save schema. Verified migration of synthetic version 1 records while preserving their balances, levels and existing operation receipts, without altering a record on read.
+- Expanded the progression suite to 26 scenarios; 16 clean Windows repetitions (416/416), including 1,056 concurrent attempts across distinct grants, duplicate receipts, limited-funds purchases, mining and unloading. Persistence regression passed 12/12.
+- Compiled on Ubuntu ARM64 running on the Android phone: zero warnings/errors, initial 26/26 and eight repetitions (208/208). Isolated Unity 2022.3.62f2 editor smoke executed the full mine/unload/upgrade/reload cycle, with zero C# errors/warnings and successful replay rejection.
+- The economics remain provisional original test values. Timed extraction, a multi-item inventory, visual gameplay, native Unity Android player acceptance and APK updating remain pending.
+
+No APK, original assets, binaries, signing material or saves were uploaded.
