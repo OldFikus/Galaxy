@@ -191,3 +191,14 @@ No APK, original assets, binaries, signing material or saves were uploaded.
 - This is an early original visual prototype, not final artwork or comprehensive interactive UI acceptance. Native Android player, touch interaction acceptance, expanded gameplay and production economy remain pending. The historical project and installed Android application remain unchanged.
 
 No APK, original assets, binaries, signing material or saves were uploaded.
+
+
+## 2026-12-19 — Lumen Relay R2: mixed-material extraction
+
+- Extended the original cargo loop to three material channels with distinct extraction times and provisional delivery values. Shared capacity, partial material unloading and atomic all-cargo delivery preserve receipt idempotency and prevent over-capacity writes, double delivery and arithmetic overflow.
+- Added save schema v3 with migration from the original project's v1/v2 formats. R2 uses a separate progress file; a validated one-time copy preserves the first prototype's save without modifying it. Synthetic migration and re-open tests passed.
+- Progression suite expanded to 34 scenarios: eight clean Windows repetitions (272/272), persistence regression 12/12, ARM64 private environment 34/34 plus four repetitions (136/136), zero managed compiler errors/warnings.
+- Built Lumen Relay R2 separately from R1. Unity 2022.3.62f2 editor and Windows x64 standalone smoke passed, including three-channel extraction, delivery, upgrade and profile copy/reload. The final build report recorded 70,157,630 bytes, zero errors and one unclassified warning; C# compiler warnings/errors were zero. Off-screen GPU scene capture passed and showed distinct material colors.
+- Real interactive UI and native Android APK acceptance remain pending, as do finite deposits, production balance and expanded gameplay. The historical project and R1 executable were preserved.
+
+No APK, original assets, binaries, signing material or saves were uploaded.
