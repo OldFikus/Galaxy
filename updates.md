@@ -202,3 +202,14 @@ No APK, original assets, binaries, signing material or saves were uploaded.
 - Real interactive UI and native Android APK acceptance remain pending, as do finite deposits, production balance and expanded gameplay. The historical project and R1 executable were preserved.
 
 No APK, original assets, binaries, signing material or saves were uploaded.
+
+
+## 2026-12-19 — Lumen Relay R3: finite deposits and sector survey
+
+- Added finite per-material reserves and persistent sector state. Extraction auto-stops at depletion; surveying requires at least one exhausted deposit, empty hold and available credits. Survey, stock and balance changes commit atomically with replay protection.
+- Added v4 save schema, reading the original project's v1–v3 formats; existing cargo and receipts are retained, legacy saves begin with sector zero/full initial reserves. R3 uses a separate progress file with validated one-time migration copy from R2 or R1, retaining older files.
+- Expanded progression tests to 42 scenarios; eight Windows repetitions (336/336), persistence regression 12/12. Android-hosted Ubuntu ARM64 42/42 plus four repetitions (168/168), zero managed build warnings/errors.
+- Built R3 Windows x64 separately. Unity 2022.3.62f2 editor and standalone Player smoke passed, including timer-driven depletion, survey and reload. Build 70,160,702 bytes, zero build errors, one unclassified warning; off-screen GPU 1280x720 scene capture passed automatically. Zero C# compiler warnings/errors.
+- Reserve and cost curves are provisional. Interactive UI/input acceptance, native Android player and APK update remain pending; R1/R2 builds and the historical project were retained. Local original-project checkpoint: d95e242.
+
+No APK, original assets, binaries, signing material or saves were uploaded.
